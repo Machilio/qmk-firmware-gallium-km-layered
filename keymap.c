@@ -32,7 +32,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
      KC_TAB,   KC_B,     KC_L,     KC_D,     KC_C,     KC_V,     KC_J,     KC_F,     KC_O,     KC_U,     KC_COMM,  KC_MINS,  KC_RBRC,  KC_BSLS, KC_DEL,    KC_END,   KC_PGDN,
      LT(LAY_NUM, KC_CAPS),  MT(MOD_LGUI, KC_N),     MT(MOD_LALT, KC_R),     MT(MOD_LSFT, KC_T),     MT(MOD_LCTL, KC_S),     KC_G,     KC_Y,     MT(MOD_LCTL, KC_H),     MT(MOD_LSFT, KC_A),     MT(MOD_LALT, KC_E),     MT(MOD_LGUI, KC_I),     KC_SLSH,            KC_ENT,
      KC_LSFT,            KC_X,     KC_Q,     KC_M,     KC_W,     KC_Z,     KC_K,     KC_P,     KC_QUOT,  KC_SCLN,  KC_DOT,             KC_RSFT,            KC_UP,
-     LT(LAY_SYM, KC_ESC), KC_LGUI,  KC_LALT,                               LT(LAY_NAV, KC_SPC),                     KC_RALT,  KC_RGUI, KC_ENT, DF(LAY_QWERTY),          KC_LEFT,  KC_DOWN,  KC_RGHT),
+     LT(LAY_NAV, KC_ESC), KC_LGUI,  KC_LALT,                               LT(LAY_SYM, KC_SPC),                     KC_RALT,  KC_RGUI, KC_ENT, DF(LAY_QWERTY),          KC_LEFT,  KC_DOWN,  KC_RGHT),
 
 [LAY_QWERTY] = LAYOUT_tkl_ansi(
      KC_ESC,   KC_F1,    KC_F2,    KC_F3,    KC_F4,    KC_F5,    KC_F6,    KC_F7,    KC_F8,    KC_F9,    KC_F10,   KC_F11,   KC_F12,             KC_PSCR,   KC_CTANA, RGB_MOD,
@@ -53,8 +53,8 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 [LAY_SYM] = LAYOUT_tkl_ansi(
      KC_TRNS,   KC_TRNS,    KC_TRNS,    KC_TRNS,    KC_TRNS,    KC_TRNS,    KC_TRNS,    KC_TRNS,    KC_TRNS,    KC_TRNS,    KC_TRNS,   KC_TRNS,   KC_TRNS,             KC_TRNS,   KC_TRNS, KC_TRNS,
      KC_TRNS,   KC_TRNS,     KC_TRNS,     KC_TRNS,     KC_TRNS,     KC_TRNS,     KC_TRNS,     KC_TRNS,     KC_TRNS,     KC_TRNS,     KC_TRNS,     KC_TRNS,  KC_TRNS,   KC_TRNS,  KC_TRNS,    KC_TRNS,  KC_TRNS,
-     KC_TRNS,   KC_TRNS,     KC_TRNS,     KC_TRNS,     KC_TRNS,     KC_TRNS,     KC_TRNS,     KC_TRNS,     KC_TRNS,     KC_TRNS,     KC_TRNS,     KC_TRNS,  KC_TRNS,  KC_TRNS,  KC_TRNS,    KC_TRNS,   KC_TRNS,
-     KC_TRNS,  KC_LT,    KC_LBRC,  KC_LCBR,  KC_LPRN,  KC_RPRN,  KC_RCBR,  KC_RBRC,  KC_GT,    KC_DQUO,     KC_TRNS,  KC_TRNS,            KC_TRNS,
+     KC_TRNS,   KC_TRNS,     KC_TRNS,     KC_TRNS,     KC_TRNS,     KC_TRNS,     KC_TRNS,     KC_TRNS,     KC_EXLM,     KC_QUES,     KC_TRNS,     KC_TRNS,  KC_TRNS,  KC_TRNS,  KC_TRNS,    KC_TRNS,   KC_TRNS,
+     KC_TRNS,  KC_LT,    KC_LBRC,  KC_LCBR,  KC_LPRN,  KC_AMPR,  KC_EQL,  KC_RPRN,  KC_RCBR,    KC_RBRC,     KC_GT,  KC_TRNS,            KC_TRNS,
      KC_TRNS,            KC_TRNS,     KC_TRNS,     KC_TRNS,     KC_TRNS,     KC_TRNS,     KC_TRNS,     KC_TRNS,     KC_TRNS,  KC_TRNS,   KC_TRNS,            KC_TRNS,             KC_TRNS,
      KC_TRNS,  KC_TRNS,  KC_TRNS,                                KC_TRNS,                                 KC_TRNS,  KC_TRNS, KC_TRNS,   KC_TRNS,          KC_TRNS,  KC_TRNS,  KC_TRNS),
 
